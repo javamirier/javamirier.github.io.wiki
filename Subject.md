@@ -1,5 +1,6 @@
 # Cars Cars Cars
-This website is dedicated to Car Brands, Models, and Classes. We chose this because we figured there was enough data publicly  available to create a relational website from. We selected 3 brands we were all somewhat familiar with, and selected popular models from those brands to ensure the longevity of the project. 
+This website is dedicated to Car Brands, Models, and Classes. We chose this because we figured there was enough data publicly  available to create a relational website from. 
+We selected 3 brands we were all somewhat familiar with, and selected popular models from those brands to ensure the longevity of the project. 
 
 ## Brands
 
@@ -36,6 +37,7 @@ In 2013, Nissan was the sixth largest automaker in the world, after Toyota, Gene
 Nissan is the world's largest electric vehicle (EV) manufacturer, with global sales of more than 275,000 all-electric vehicles as of mid-December 2016. The top-selling vehicle of the carmaker's lineup is the Nissan Leaf, an all-electric car and the world's top-selling highway-capable plug-in electric car in history; more than 240,000 have been sold worldwide as of September 2016.
 
 **Models Used**
+
 Armada
 GTR
 Versa Note
