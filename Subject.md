@@ -12,8 +12,8 @@ The Ford Motor Company (commonly referred to simply as "Ford") is an American mu
 
 **Models Used**
 
-Mustang
-Explorer 
+Mustang/
+Explorer/
 Focus
 
 ### BMW
@@ -22,8 +22,8 @@ Bayerische Motoren Werke AG  German for Bavarian Motor Works), usually known und
 
 **Models Used**
 
-M4
-X1
+M4/
+X1/
 I3
 
 ### Nissan
@@ -38,6 +38,6 @@ Nissan is the world's largest electric vehicle (EV) manufacturer, with global sa
 
 **Models Used**
 
-Armada
-GTR
+Armada/
+GTR/
 Versa Note
