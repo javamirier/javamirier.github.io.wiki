@@ -66,7 +66,7 @@ Bootstrap is the second most-starred project on GitHub, with more than 107,000 s
 
 JQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript (from the JQuery website).
 
-We used JQuery to read in the data from the current table, then based on whatever column header was clicked, restructure the table with the order based on the column, and the replace the previous table with a new, ordered table.  
+We used JQuery to read in the data from the current table, then based on whatever column header was clicked, restructure the table with the order based on the column, and the replace the previous table with a new, ordered table thus creating the dynamic table we wanted.
 
 
 
