@@ -62,3 +62,11 @@ Bootstrap is a free and open-source front-end web framework for designing websit
 
 Bootstrap is the second most-starred project on GitHub, with more than 107,000 stars and 48,000 forks.
 
+### JQuery
+
+JQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript (from the JQuery website).
+
+We used JQuery to read in the data from the current table, then based on whatever column header was clicked, restructure the table with the order based on the column, and the replace the previous table with a new, ordered table.  
+
+
+
