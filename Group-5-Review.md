@@ -9,7 +9,6 @@
 
 ## What can they do better? 
 1. Spacing 
-
     a. The tables could fill more of the page. They feel a little awkwardly small right now. 
     b. Some text on the about page is obscured by images. 
 
