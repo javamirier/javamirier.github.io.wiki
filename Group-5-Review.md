@@ -8,10 +8,8 @@
 2. How to better integrate the JS search and sort functionalities with CSS and bootstrap 
 
 ## What can they do better? 
-1. Spacing 
-
-    a. The tables could fill more of the page. They feel a little awkwardly small right now. 
-
+1. Spacing </br>
+    a. The tables could fill more of the page. They feel a little awkwardly small right now. </br>
     b. Some text on the about page is obscured by images. 
 
 ## What puzzles us about their website? 
