@@ -10,4 +10,4 @@ This wiki will go over the method of organization for our information, the subje
 
 [Critique of our site](Self-Evaluation)
 
-[Critique of Group 5](Group 5 Review)
+[Critique of Group 5](Group-5-Review)
