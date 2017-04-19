@@ -8,4 +8,4 @@ This wiki will go over the method of organization for our information, the subje
 
 [Technologies Used](Tech)
 
-[Site Critique](Critique) 
+[Critique of Our Site](Review)
