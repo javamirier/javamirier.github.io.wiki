@@ -16,4 +16,3 @@
 ## What puzzles us about their website? 
 1. Why didn't they close the h5 tag at the end of the about.html file? 
 2. Why did they construct the details tables in such a strange way? 
-2. 
