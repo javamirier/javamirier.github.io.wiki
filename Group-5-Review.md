@@ -11,6 +11,7 @@
 1. Spacing 
 
     a. The tables could fill more of the page. They feel a little awkwardly small right now. 
+
     b. Some text on the about page is obscured by images. 
 
 ## What puzzles us about their website? 
