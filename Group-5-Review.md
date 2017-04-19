@@ -1,6 +1,6 @@
 ## What did they do well? 
 
-## What did they learn from their website? 
+## What did we learn from their website? 
 
 ## What can they do better? 
 
