@@ -7,3 +7,5 @@ This wiki will go over the method of organization for our information, the subje
 [How we organized the site](Organization)
 
 [Technologies Used](Tech)
+
+[Site Critique](Critique) 
