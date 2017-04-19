@@ -9,3 +9,5 @@ This wiki will go over the method of organization for our information, the subje
 [Technologies Used](Tech)
 
 [Critique of our site](Review)
+
+[Critique of Group 5](Group5)
