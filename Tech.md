@@ -74,7 +74,15 @@ PlanITPoker is a online tool used for teams to plan tasks, estimating the relati
 
 We used PlanITPoker to estimate the difficulty of various tasks and prioritize accordingly, assigning tasks to group members based on who had the most experience with the required tools.
 
+### SpeakerDeck
 
+SpeakerDeck is a slide hosting service from GitHub. They describe themselves as "the best way to share presentations online. Simply upload your slides as a PDF, and we’ll turn them into a beautiful online experience. View them on SpeakerDeck.com, or share them on any website with an embed code."
+
+We used SpeakerDeck to host our final presentation, for a convenient and aesthetically pleasing way to present. Using SpeakerDeck as a host also helps with accessibility to the presentation, since any device with internet access will be able to access it.
+
+### Flask
+
+"Flask is a microframework for Python based on Werkzeug, Jinja 2 and good intentions." A microframework is described as a minimalistic web application framework. It is contrasted with full-stack frameworks, also called enterprise frameworks.
 
 
 
