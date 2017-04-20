@@ -68,5 +68,13 @@ JQuery is a fast, small, and feature-rich JavaScript library. It makes things li
 
 We used JQuery to read in the data from the current table, then based on whatever column header was clicked, restructure the table with the order based on the column, and the replace the previous table with a new, ordered table thus creating the dynamic table we wanted.
 
+### PlanITPoker
+
+PlanITPoker is a online tool used for teams to plan tasks, estimating the relative size of various objectives and applying the "Planning Poker" method to effectively create a game plan. 
+
+We used PlanITPoker to estimate the difficulty of various tasks and prioritize accordingly, assigning tasks to group members based on who had the most experience with the required tools.
+
+
+
 
 
